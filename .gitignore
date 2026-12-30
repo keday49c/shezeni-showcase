@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.db
+pipelines/out/
+pipelines/queue/
+pipelines/samples/synthetic_video.mp4
+pipelines/samples/synthetic_ocr.png
+models/*.tflite
+*.mp4
+!docs/*.png

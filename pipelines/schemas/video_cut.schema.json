@@ -1,0 +1,8 @@
+{"$schema":"http://json-schema.org/draft-07/schema#","title":"VideoCutPayload","type":"object",
+"required":["input_path","rights_attestation","attested_by","source_description"],
+"properties":{"input_path":{"type":"string","description":"local file only; remote download disabled"},
+"rights_attestation":{"enum":["own","authorized_license","public_domain","synthetic_generated"]},
+"attested_by":{"type":"string"},"source_description":{"type":"string"},
+"srt_path":{"type":"string"},"burn_captions":{"type":"boolean"},
+"cuts":{"type":"array","items":{"type":"object","required":["start","duration"],
+"properties":{"start":{"type":"number","minimum":0},"duration":{"type":"number","exclusiveMinimum":0},"name":{"type":"string"}}}}}}

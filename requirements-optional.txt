@@ -1,0 +1,7 @@
+# Optional AI engines for smart clips / dubbing translation.
+# Without them the code degrades honestly (center crop, no fake translation).
+faster-whisper>=1.0   # word-level transcription for smart clips
+numpy>=1.26           # audio buffer for faster-whisper
+mediapipe>=0.10       # BlazeFace face tracking (needs the .tflite model, see README)
+opencv-python-headless>=4.8  # frame sampling + Haar cascade fallback
+argostranslate>=1.9   # offline caption translation for dubbing (optional)

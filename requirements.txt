@@ -1,0 +1,3 @@
+# Core: synthetic sample generation. The media workers themselves use only
+# the Python standard library plus system tools (FFmpeg/ffprobe).
+Pillow>=10.0

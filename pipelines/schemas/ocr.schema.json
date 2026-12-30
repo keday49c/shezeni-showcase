@@ -1,0 +1,39 @@
+{
+ "$schema": "http://json-schema.org/draft-07/schema#",
+ "title": "OcrPayload",
+ "type": "object",
+ "required": [
+  "input_path",
+  "rights_attestation",
+  "attested_by",
+  "source_description"
+ ],
+ "properties": {
+  "input_path": {
+   "type": "string"
+  },
+  "rights_attestation": {
+   "enum": [
+    "own",
+    "authorized_license",
+    "public_domain",
+    "synthetic_generated"
+   ]
+  },
+  "attested_by": {
+   "type": "string"
+  },
+  "source_description": {
+   "type": "string"
+  },
+  "lang": {
+   "type": "string",
+   "default": "por+eng"
+  },
+  "psm": {
+   "type": "integer",
+   "minimum": 0,
+   "maximum": 13
+  }
+ }
+}
