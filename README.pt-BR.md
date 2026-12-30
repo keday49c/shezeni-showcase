@@ -55,6 +55,10 @@ python3 -m workers.smart_clips /caminho/video-longo.mp4 ./clips-out 30 3
 
 A configuração é opcional e sem segredos — veja [`.env.example`](.env.example) (`SHEZENI_FFMPEG`, `SHEZENI_FFPROBE`, `SHEZENI_FACE_MODEL`, `PIPER_MODEL`).
 
+## Executável / instalador
+
+Não há executável nem instalador para baixar. A Shezeni é um projeto de código-fonte para rodar local: clone o repositório, instale Python 3.11+ e FFmpeg (veja os pré-requisitos acima) e siga o Como rodar.
+
 ## Arquitetura
 
 ```
